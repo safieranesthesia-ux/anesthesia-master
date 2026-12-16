@@ -33,3 +33,12 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# ---- Web / PWA ----
+node_modules/
+.DS_Store
+Thumbs.db
+
+# ZCode Sites deployment artifacts (local preview only)
+.zcode-site/
+.zcode-site.json
